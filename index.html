@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aishwarya A V | Software Developer Portfolio</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #1e293b;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --accent: #38bdf8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        section {
+            padding: 3rem 8%;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-left: 5px solid var(--primary);
+            padding-left: 10px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Internship */
+        .internship ul {
+            margin-top: 1rem;
+            padding-left: 1.2rem;
+        }
+
+        /* Projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            border-left: 6px solid var(--primary);
+        }
+
+        .project-card h3 {
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+        }
+
+        .project-card span {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 5px 5px 0 0;
+        }
+
+        /* Skills */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-box h3 {
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .skill-box ul {
+            list-style: none;
+        }
+
+        .skill-box li {
+            background: #f1f5f9;
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+        }
+
+        /* Education & Certifications */
+        .two-column {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Testimonials */
+        blockquote {
+            font-style: italic;
+            border-left: 5px solid var(--accent);
+            padding-left: 15px;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact */
+        .contact a {
+            display: inline-block;
+            margin-right: 15px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #e2e8f0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Aishwarya A V</h1>
+    <p>India | Software Developer | Android & Full Stack Enthusiast</p>
+    <p>Java • Python • Kotlin • Android • React • Node.js</p>
+</header>
+
+<section>
+    <h2>Introduction</h2>
+    <div class="card">
+        <p>
+            I am a passionate software developer with a strong interest in Android application development
+            and full-stack technologies. I enjoy building efficient, user-friendly applications and
+            continuously learning new tools and frameworks.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Internship Experience</h2>
+    <div class="card internship">
+        <h3>Android App Development Intern (Using Gen AI)</h3>
+        <p><strong>Duration:</strong> 3 Months</p>
+        <ul>
+            <li>Developed Android applications using Kotlin and Jetpack components</li>
+            <li>Integrated Generative AI APIs for smart features and automation</li>
+            <li>Worked with Room Database and Firebase for data management</li>
+            <li>Improved app performance, UI design, and user experience</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="projects">
+
+        <div class="card project-card">
+            <h3>Contact Book Application</h3>
+            <p>
+                An Android application that allows users to add, edit, delete, and search contacts efficiently.
+                The app focuses on simplicity, performance, and data persistence.
+            </p>
+            <div>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Room DB</span>
+                <span>MVVM</span>
+            </div>
+        </div>
+
+        <div class="card project-card">
+            <h3>Expense Tracker App</h3>
+            <p>
+                A personal finance app to track income and expenses with monthly summaries and charts.
+            </p>
+            <p><strong>Technologies:</strong> Android, Kotlin, SQLite</p>
+            <div>
+                <span>Kotlin</span>
+                <span>Android</span>
+                <span>SQLite</span>
+            </div>
+        </div>
+
+        <div class="card project-card">
+            <h3>Student Management System</h3>
+            <p>
+                A CRUD-based application for managing student records with search and filtering features.
+            </p>
+            <div>
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Spring Boot</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+
+        <div class="card skill-box">
+            <h3>Programming</h3>
+            <ul>
+                <li>Java</li>
+                <li>Python</li>
+                <li>Kotlin</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="card skill-box">
+            <h3>Development</h3>
+            <ul>
+                <li>Android App Development</li>
+                <li>REST APIs</li>
+                <li>Full Stack Basics</li>
+            </ul>
+        </div>
+
+        <div class="card skill-box">
+            <h3>Tools & Databases</h3>
+            <ul>
+                <li>Git & GitHub</li>
+                <li>Firebase</li>
+                <li>Room DB / SQLite</li>
+            </ul>
+        </div>
+
+        <div class="card skill-box">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Team Collaboration</li>
+                <li>Communication</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Education & Certifications</h2>
+    <div class="two-column">
+
+        <div class="card">
+            <h3>Bachelor of Computer Science</h3>
+            <p>Rajeev Institute of Technology , Hassan</p>
+            <p>2022 – 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>Certifications</h3>
+            <ul>
+                <li>Data Science Certification</li>
+                <li>Java Programming Certification</li>
+                <li>Introduction to Generative AI</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Testimonials</h2>
+    <div class="card">
+        <blockquote>
+            "Aishwarya is a quick learner with strong problem-solving skills and a passion for Android development."
+        </blockquote>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="card contact">
+        <p>Email: aishwaryaav2212@gmail.com</p>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Aishwarya A V | Software Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
